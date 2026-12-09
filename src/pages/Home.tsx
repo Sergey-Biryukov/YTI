@@ -70,7 +70,7 @@ export default function Home() {
       <FadeIn className="mission-purpose-copy">
         <p className="eyebrow">Why this work matters</p>
         <h2>Every child deserves the chance to heal and thrive.</h2>
-        <p>Traumatic experiences can affect how young people feel, learn, and connect. YTI is being established to help clinicians and child-serving systems access the understanding, tools, training, research, and implementation support they need.</p>
+        <p>Traumatic experiences often affect how young people feel, learn, and connect. YTI works with and helps clinicians and child-serving organizations gain valuable access and understanding. We provide tools, training, research, and support they need.</p>
       </FadeIn>
       <FadeIn className="mission-statement-card" direction="left" delay={0.12}>
         <p className="eyebrow">Our mission</p>
