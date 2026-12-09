@@ -40,7 +40,7 @@ export default function Home() {
         <div className="home-hero-copy">
           <p className="eyebrow">Youth Trauma Initiative</p>
           <h1>Trauma care,<br className="desktop-break"/> within reach for every child.</h1>
-          <p className="hero-tagline">YTI is working to bring the tools, training, and support that strengthen trauma care to the people helping children around the world.</p>
+          <p className="hero-tagline">YOUTH TRAUMA INITIATIVE brings tools, training, and support to strengthen the care of people helping children around the world.</p>
           <div className="hero-actions">
             <Link className="button-primary" to="/mission">Our mission <span aria-hidden="true">→</span></Link>
             <Link className="hero-text-link" to="/get-involved">Get involved</Link>
